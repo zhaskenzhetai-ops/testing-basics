@@ -9,7 +9,7 @@ public class CalculatorTest {
     private final Calculator calculator = new Calculator();
 
     @Test
-    void add_shouldReturnSum() {
+    void add_shouldReturnCorrectSum() {
         assertEquals(5, calculator.add(2, 3));
     }
 
